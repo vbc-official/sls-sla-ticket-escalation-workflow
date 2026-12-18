@@ -1,0 +1,17 @@
+{
+  "name": "sls-sla-ticket-escalation-workflow",
+  "displayName": "Thiết lập SLA xử lý ticket khiếu nại và quy trình chuyển cấp (Escalation)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sls-sla-ticket-escalation-workflow",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Thiết lập SLA xử lý ticket khiếu nại và quy trình chuyển cấp (Escalation) - Xây dựng hệ thống Cam kết chất lượng dịch vụ (SLA) theo mức độ nghiêm trọng | AI Skill Bán hàng B2B & CRM",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill sls-sla-ticket-escalation-workflow cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho sls-sla-ticket-escalation-workflow"
+  ]
+}
